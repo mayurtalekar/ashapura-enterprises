@@ -1,0 +1,5 @@
+.why-item { display: flex; gap: 1.1rem; align-items: flex-start; padding: 1.5rem; border-radius: var(--radius); border: 1px solid var(--border); transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition); }
+.why-item:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: var(--color-primary); }
+.why-item__icon { flex-shrink: 0; width: 56px; height: 56px; border-radius: 50%; background: var(--color-primary); color: var(--color-white); display: grid; place-items: center; font-size: 1.35rem; }
+.why-item h3 { font-size: 1.1rem; margin-bottom: 0.35rem; }
+.why-item p { font-size: 0.93rem; }

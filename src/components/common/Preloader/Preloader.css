@@ -1,0 +1,13 @@
+.preloader { position: fixed; inset: 0; z-index: 3000; display: grid; place-items: center; background: #111; color: #fff; transition: transform 0.8s cubic-bezier(0.77, 0, 0.18, 1); }
+.preloader.is-leaving { transform: translateY(-100%); }
+.preloader__inner { text-align: center; padding: 1rem; }
+.preloader svg { width: min(260px, 70vw); margin: 0 auto 1.5rem; overflow: visible; }
+.preloader rect { fill: var(--color-primary); transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(0); animation: skRise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+.preloader line { stroke: #fff; stroke-width: 3; }
+.preloader__title { font-family: var(--font-heading); font-weight: 700; color: #fff; font-size: clamp(1.6rem, 5vw, 2.4rem); animation: fadeUp 0.8s ease 0.5s both; }
+.preloader__title span { color: var(--color-primary); }
+.preloader p { color: rgba(255, 255, 255, 0.65); letter-spacing: 0.1em; margin-top: 0.4rem; animation: fadeUp 0.8s ease 0.8s both; }
+.preloader__bar { width: 200px; height: 3px; background: rgba(255, 255, 255, 0.15); margin: 1.75rem auto 0; border-radius: 3px; overflow: hidden; }
+.preloader__bar i { display: block; height: 100%; background: var(--color-primary); animation: load 1.9s ease forwards; }
+@keyframes load { from { width: 0; } to { width: 100%; } }
+@keyframes skRise { from { transform: scaleY(0); } to { transform: scaleY(1); } }

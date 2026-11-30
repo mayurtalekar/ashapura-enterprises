@@ -1,0 +1,82 @@
+/* Professional polish layer — loaded last so it refines component styles. */
+:root {
+  --text: #4f4f4f;
+  --radius: 14px;
+  --radius-btn: 10px;
+  --shadow-sm: 0 1px 3px rgba(17, 17, 17, 0.06), 0 4px 14px rgba(17, 17, 17, 0.05);
+  --shadow-md: 0 10px 30px rgba(17, 17, 17, 0.1);
+}
+[data-theme='dark'] { --text: #b9b9b9; }
+
+body { font-size: 1.0625rem; line-height: 1.75; font-weight: 400; letter-spacing: -0.005em; }
+h1, h2, h3, h4 { letter-spacing: -0.02em; }
+h2 { font-size: clamp(2rem, 3.6vw, 2.85rem); font-weight: 700; }
+h3 { font-size: 1.3rem; font-weight: 600; }
+.section { padding: 6.25rem 0; }
+@media (max-width: 992px) { .section { padding: 4.5rem 0; } }
+@media (max-width: 768px) { .section { padding: 3.5rem 0; } }
+
+/* section headings: confident and tidy */
+.section-heading { margin-bottom: 3.5rem; max-width: 780px; }
+.section-heading__label { font-size: 0.82rem; letter-spacing: 0.18em; display: inline-flex; align-items: center; gap: 0.75rem; }
+.section-heading--center .section-heading__label::before, .section-heading--center .section-heading__label::after,
+.section-heading--left .section-heading__label::before { content: ''; width: 28px; height: 2px; background: var(--color-primary); display: inline-block; }
+.section-heading--left .section-heading__label::before { display: none; }
+.section-heading__sub { font-size: 1.15rem; }
+
+/* buttons: refined rectangles instead of bubbly pills */
+.btn, .navbar__cta, .qs__btn { border-radius: var(--radius-btn); letter-spacing: 0.01em; }
+.btn { padding: 0.95rem 2.1rem; font-size: 1rem; }
+.btn:hover { transform: translateY(-2px); }
+.btn--primary { box-shadow: 0 8px 22px rgba(245, 124, 0, 0.28); }
+
+/* hero typography */
+.hero h1 { font-size: clamp(2.5rem, 5.4vw, 4.3rem); line-height: 1.1; letter-spacing: -0.03em; }
+.hero p { font-size: 1.15rem; max-width: 640px; }
+.hero__badge { border-radius: var(--radius-btn); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.5rem 1.1rem; }
+.hero__stat strong { font-size: clamp(2rem, 3.2vw, 2.7rem); }
+.hero__stat span { font-size: 0.9rem; font-weight: 500; }
+.hero__stat { padding: 1.9rem 1rem; }
+
+/* cards: one consistent, solid style */
+.service-card, .why-item, .value-card, .process__step, .mv-card, .info-card, .project-card, .timeline__step, .featured, .contact-form-wrap, .faq__item, .presence__chip {
+  border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+}
+.service-card { border-top: 1px solid var(--border); padding: 2.4rem 2rem; position: relative; overflow: hidden; }
+.service-card::before { content: ''; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: var(--color-primary); transform: scaleX(0); transform-origin: left; transition: transform 0.45s ease; }
+.service-card:hover::before { transform: scaleX(1); }
+.service-card:hover, .value-card:hover, .process__step:hover, .why-item:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+.service-card h3 { font-size: 1.25rem; }
+.service-card p, .why-item p, .value-card p, .process__step p { font-size: 1rem; }
+
+/* icons: rounded squares read more corporate than circles */
+.service-card__icon, .why-item__icon, .value-card__icon, .info-card__icon, .mv-card__icon { border-radius: 14px; }
+.service-card__icon, .why-item__icon, .value-card__icon { width: 64px; height: 64px; }
+.service-card:hover .service-card__icon, .why-item:hover .why-item__icon, .value-card:hover .value-card__icon, .info-card:hover .info-card__icon, .mv-card:hover .mv-card__icon { transform: scale(1.06); }
+
+/* calm down the playful motion */
+.intro__icon, .svc-row__visual svg, .featured__visual svg, .project-card__bg-icon, .intro__card { animation: none; }
+.about-story__visual span { animation: none; }
+.timeline__num { animation: none; box-shadow: 0 0 0 6px var(--bg-alt); }
+.badge--running::before { display: none; }
+.tilt { transition: transform 0.35s ease-out; }
+.proj-cat { border-radius: var(--radius); }
+.proj-cat__count { font-size: 4.5rem; }
+
+/* marquee: slimmer and more understated */
+.marquee { padding: 0.75rem 0; }
+.marquee__item { font-size: 0.78rem; letter-spacing: 0.2em; font-weight: 600; }
+
+/* navbar */
+.navbar__link { font-size: 0.97rem; font-weight: 500; }
+.navbar__brand-text strong { font-weight: 700; letter-spacing: -0.02em; }
+
+/* banners / visuals / forms */
+.page-banner h1 { letter-spacing: -0.025em; }
+.page-banner p { font-size: 1.2rem; }
+.svc-row__text p, .about-story__p, .intro__p { font-size: 1.075rem; }
+.contact-form-wrap { padding: 2.75rem; }
+.form-group input, .form-group select, .form-group textarea { padding: 0.9rem 1rem; border-radius: 10px; }
+.qs { border-radius: 14px; border-top-width: 3px; }
+.footer { font-size: 1rem; }
+.footer h3 { font-size: 1.15rem; }

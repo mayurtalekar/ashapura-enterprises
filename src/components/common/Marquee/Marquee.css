@@ -1,0 +1,6 @@
+.marquee { overflow: hidden; background: linear-gradient(90deg, var(--color-primary-dark), var(--color-primary), var(--color-primary-dark)); padding: 0.95rem 0; position: relative; z-index: 2; }
+.marquee__track { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+.marquee:hover .marquee__track { animation-play-state: paused; }
+.marquee__item { display: inline-flex; align-items: center; gap: 1.75rem; padding-right: 1.75rem; color: #fff; font-family: var(--font-heading); font-weight: 600; font-size: 0.95rem; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap; }
+.marquee__item i { width: 8px; height: 8px; background: #fff; transform: rotate(45deg); opacity: 0.85; }
+@keyframes marquee { to { transform: translateX(-50%); } }
