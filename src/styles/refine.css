@@ -80,3 +80,7 @@ h3 { font-size: 1.3rem; font-weight: 600; }
 .qs { border-radius: 14px; border-top-width: 3px; }
 .footer { font-size: 1rem; }
 .footer h3 { font-size: 1.15rem; }
+
+/* pages that are not open yet: look normal, but cannot be clicked */
+.is-disabled { pointer-events: none; cursor: default; }
+.navbar__link.is-disabled::after { display: none; }

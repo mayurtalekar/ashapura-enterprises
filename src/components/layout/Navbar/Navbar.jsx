@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { FaBars, FaTimes, FaChevronDown, FaSun, FaMoon } from 'react-icons/fa'
 import useTheme from '../../../hooks/useTheme'
 import logo from '../../../assets/images/logo.png'
+import { isEnabled } from '../../../utils/links'
 import siteConfig from '../../../data/siteConfig'
 import './Navbar.css'
 
@@ -80,7 +81,13 @@ export default function Navbar() {
         <nav aria-label="Primary" id="primary-menu" className={`navbar__menu ${menuOpen ? 'is-open' : ''}`}>
           <ul>
             {siteConfig.navLinks.map((item) =>
-              item.children ? (
+              item.children && !item.children.some((c) => isEnabled(c.path)) ? (
+                <li key={item.label}>
+                  <span className="navbar__link is-disabled" aria-disabled="true">
+                    {item.label} <FaChevronDown className="navbar__chevron" aria-hidden="true" />
+                  </span>
+                </li>
+              ) : item.children ? (
                 <li
                   key={item.label}
                   ref={dropdownRef}
@@ -106,7 +113,9 @@ export default function Navbar() {
                 </li>
               ) : (
                 <li key={item.path}>
-                  <NavLink to={item.path} end={item.path === '/'} className="navbar__link">{item.label}</NavLink>
+                  {isEnabled(item.path)
+                    ? <NavLink to={item.path} end={item.path === '/'} className="navbar__link">{item.label}</NavLink>
+                    : <span className="navbar__link is-disabled" aria-disabled="true">{item.label}</span>}
                 </li>
               ),
             )}
@@ -116,7 +125,9 @@ export default function Navbar() {
               </button>
             </li>
             <li className="navbar__cta-item">
-              <NavLink to={siteConfig.contactLink.path} className="navbar__cta">{siteConfig.contactLink.label}</NavLink>
+              {isEnabled(siteConfig.contactLink.path)
+                ? <NavLink to={siteConfig.contactLink.path} className="navbar__cta">{siteConfig.contactLink.label}</NavLink>
+                : <span className="navbar__cta is-disabled" aria-disabled="true">{siteConfig.contactLink.label}</span>}
             </li>
           </ul>
         </nav>

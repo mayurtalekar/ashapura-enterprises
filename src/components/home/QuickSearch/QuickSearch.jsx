@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { FaSearch } from 'react-icons/fa'
+import { isEnabled } from '../../../utils/links'
 import { contact } from '../../../data/pageContent'
 import './QuickSearch.css'
 
@@ -16,6 +17,8 @@ export default function QuickSearch() {
     if (location) q.set('location', location)
     navigate(`/contact?${q.toString()}`)
   }
+
+  if (!isEnabled('/contact')) return null
 
   return (
     <form className="qs anim" style={{ '--d': '0.95s' }} onSubmit={submit} aria-label="Quick property enquiry">

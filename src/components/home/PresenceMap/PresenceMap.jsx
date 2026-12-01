@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import SmartLink from '../../common/SmartLink'
 import { FaMapMarkerAlt } from 'react-icons/fa'
 import Reveal from '../../common/Reveal'
 import SectionHeading from '../../common/SectionHeading/SectionHeading'
@@ -23,7 +23,7 @@ export default function PresenceMap() {
         <div className="presence">
           <Reveal variant="left" className="presence__list">
             {presence.map((p) => (
-              <Link
+              <SmartLink
                 key={p.name}
                 to={`/contact?interest=buying&location=${p.name}`}
                 className={`presence__chip ${active === p.name ? 'is-active' : ''}`}
@@ -36,7 +36,7 @@ export default function PresenceMap() {
                   {p.running > 0 && <em className="tag tag--run">{p.running} Running</em>}
                   {p.upcoming > 0 && <em className="tag tag--up">{p.upcoming} Upcoming</em>}
                 </span>
-              </Link>
+              </SmartLink>
             ))}
           </Reveal>
 

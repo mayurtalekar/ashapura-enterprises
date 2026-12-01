@@ -21,6 +21,9 @@ const siteConfig = {
     { label: 'LinkedIn', icon: 'linkedin', url: '#' },
     { label: 'YouTube', icon: 'youtube', url: '#' },
   ],
+  // Pages that are clickable for now. Add '/about', '/services', '/projects/running', '/projects/completed',
+  // '/projects/upcoming', '/contact' here when you are ready to open them up.
+  enabledPaths: ['/'],
   navLinks: [
     { label: 'Home', path: '/' },
     { label: 'About', path: '/about' },

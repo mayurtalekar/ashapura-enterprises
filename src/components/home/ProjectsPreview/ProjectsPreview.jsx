@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import SmartLink from '../../common/SmartLink'
 import { FaArrowRight } from 'react-icons/fa'
 import Button from '../../common/Button/Button'
 import Tilt from '../../common/Tilt'
@@ -22,11 +22,11 @@ export default function ProjectsPreview() {
         <div className="grid grid-3">
           {categories.map((c, i) => (
             <Reveal key={c.id} delay={i * 100}>
-              <Tilt><Link to={c.to} className="proj-cat">
+              <Tilt><SmartLink to={c.to} className="proj-cat">
                 <Count value={c.count} />
                 <h3>{c.title}</h3>
                 <span className="proj-cat__link">View Projects <FaArrowRight aria-hidden="true" /></span>
-              </Link></Tilt>
+              </SmartLink></Tilt>
             </Reveal>
           ))}
         </div>

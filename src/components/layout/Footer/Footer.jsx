@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from 'react-icons/fa'
+import SmartLink from '../../common/SmartLink'
 import logo from '../../../assets/images/logo.png'
 import siteConfig from '../../../data/siteConfig'
 import './Footer.css'
@@ -21,12 +22,12 @@ export default function Footer() {
 
         <div className="footer__col">
           <h3>Quick Links</h3>
-          <ul>{siteConfig.quickLinks.map((l) => <li key={l.path}><Link to={l.path}>{l.label}</Link></li>)}</ul>
+          <ul>{siteConfig.quickLinks.map((l) => <li key={l.path}><SmartLink to={l.path}>{l.label}</SmartLink></li>)}</ul>
         </div>
 
         <div className="footer__col">
           <h3>Projects</h3>
-          <ul>{siteConfig.projectLinks.map((l) => <li key={l.path}><Link to={l.path}>{l.label}</Link></li>)}</ul>
+          <ul>{siteConfig.projectLinks.map((l) => <li key={l.path}><SmartLink to={l.path}>{l.label}</SmartLink></li>)}</ul>
         </div>
 
         <div className="footer__col">
