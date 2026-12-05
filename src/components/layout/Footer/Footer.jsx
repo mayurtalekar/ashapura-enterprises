@@ -14,9 +14,9 @@ export default function Footer() {
       <div className="container footer__grid">
         <div className="footer__col">
           <Link to="/" className="footer__brand">
-            <img src={logo} alt="Ashapura Enterprises logo" />
-            <span><strong>{siteConfig.shortName}</strong><small>ENTERPRISES</small></span>
+            <img src={logo} alt="Maa Ashapura Group logo" />
           </Link>
+          <p className="footer__slogan">{siteConfig.slogan}</p>
           <p>{siteConfig.description}</p>
         </div>
 
@@ -47,8 +47,8 @@ export default function Footer() {
       </div>
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
-          <span>© {year} Ashapura Enterprises. All Rights Reserved.</span>
-          <span>MSME Registered</span>
+          <span>© {year} Maa Ashapura Group. All Rights Reserved.</span>
+          <span>{siteConfig.registrations}</span>
         </div>
       </div>
     </footer>

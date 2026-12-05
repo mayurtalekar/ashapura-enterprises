@@ -1,6 +1,6 @@
-# Ashapura Enterprises
+# Maa Ashapura Group
 
-Responsive marketing website for **Ashapura Enterprises** — Real Estate | Property Development | Civil Contracts.
+Responsive marketing website for **Maa Ashapura Group** — Real Estate | Property Development | Civil Contracts | Infrastructure.
 Built with React + Vite, react-router-dom, react-icons and plain CSS (CSS variables). No backend.
 
 ## Run
@@ -20,13 +20,13 @@ src/
 ├── assets/images/logo.png
 ├── components/
 │   ├── layout/   Navbar, Footer, Layout (Navbar + Outlet + Footer + WhatsApp button)
-│   ├── common/   PageBanner, SectionHeading, Button, CTASection, ServiceCard, ProjectCard,
-│   │             Reveal (scroll animation wrapper), iconMap, ScrollToTop
-│   └── home/     HeroSection, IntroSection, ServicesPreview, ProjectsPreview, WhyChooseUs
-├── pages/        Home, About, Services, Projects (completed/running/upcoming), Contact, NotFound
-├── data/         ALL text content (siteConfig, services, projects, whyChooseUs, coreValues, pageContent)
-├── hooks/        useReveal, usePageTitle
-├── styles/       variables.css, global.css
+│   ├── common/   Shared UI: Button, SmartLink, Reveal, PageBanner, SectionHeading, cards, StoryChapter, ...
+│   └── home/     Home page sections
+├── pages/        Home, About, Services, Companies, Team, Projects (completed/running/upcoming), Contact, NotFound
+├── data/         Page content (siteConfig, pageContent, story, group, companies, team, services, projects, ...)
+├── hooks/        useReveal, useCountUp, usePageTitle, useTheme
+├── utils/        links.js (which routes are clickable)
+├── styles/       variables.css, global.css, refine.css
 ├── App.jsx       routes
 └── main.jsx
 ```
@@ -36,6 +36,11 @@ src/
 | What | Where |
 |---|---|
 | Page text, services, projects, values | `src/data/*.js` |
+| About page story | `src/data/story.js` |
+| Founders, professional counts, business activities | `src/data/group.js` |
+| Sister concern companies | `src/data/companies.js` |
+| Directors, professionals, photos | `src/data/team.js` |
+| Which pages are clickable | `enabledPaths` in `src/data/siteConfig.js` |
 | Phone, email, address, WhatsApp, map, social links, nav links | `src/data/siteConfig.js` |
 | Logo | replace `src/assets/images/logo.png` (and `public/favicon.png`) |
 | Colors, fonts, spacing | `src/styles/variables.css` |
@@ -44,5 +49,5 @@ src/
 
 ## Routes
 
-`/`, `/about`, `/services`, `/projects/completed`, `/projects/running`, `/projects/upcoming`, `/contact`, and a 404 fallback.
+`/`, `/about`, `/services`, `/companies`, `/team`, `/projects/completed`, `/projects/running`, `/projects/upcoming`, `/contact`, and a 404 fallback.
 The contact page accepts `?interest=` (buying, selling, builder, reseller, civil, general) and `?location=` to prefill the form.

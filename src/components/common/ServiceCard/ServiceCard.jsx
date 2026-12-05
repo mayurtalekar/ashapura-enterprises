@@ -6,7 +6,7 @@ export default function ServiceCard({ icon, title, text }) {
     <article className="service-card">
       <div className="service-card__icon"><Icon name={icon} /></div>
       <h3>{title}</h3>
-      <p>{text}</p>
+      {text && <p>{text}</p>}
     </article>
   )
 }

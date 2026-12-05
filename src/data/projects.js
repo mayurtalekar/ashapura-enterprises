@@ -7,11 +7,11 @@ export const completedProjects = [
       ['Project Name', 'Sai Shakti CHS Ltd.'],
       ['Location', 'Gandhi Nagar, Dombivli East, Maharashtra.'],
       ['Project By', 'Shree Laxmi Reality.'],
-      ['Company', 'Ashapura Enterprises.'],
+      ['Company', 'Maa Ashapura Group.'],
       ['Project Category', 'Tender-Based Civil Contract.'],
     ],
     description: [
-      'Ashapura Enterprises was associated with the tender-based civil contract work for Sai Shakti CHS Ltd., located in Gandhi Nagar, Dombivli East. The project was by Shree Laxmi Reality.',
+      'Maa Ashapura Group was associated with the tender-based civil contract work for Sai Shakti CHS Ltd., located in Gandhi Nagar, Dombivli East. The project was by Shree Laxmi Reality.',
       'Through our involvement in civil contract activities, we continue to explore opportunities in construction and development-related projects.',
     ],
   },
@@ -36,7 +36,7 @@ export const projectPages = {
   running: {
     title: 'Running Projects',
     banner: { heading: 'Our Ongoing Projects', subheading: 'Discover Residential Opportunities Across Growing Locations.' },
-    intro: ['Ashapura Enterprises is associated with ongoing real estate opportunities across Maharashtra. Our project portfolio includes developments in Dombivli, Neral, and Panvel, offering customers opportunities to explore properties in different locations.'],
+    intro: ['Maa Ashapura Group is associated with ongoing real estate opportunities across Maharashtra. Our project portfolio includes developments in Dombivli, Neral, and Panvel, offering customers opportunities to explore properties in different locations.'],
     statusLabel: 'Running',
     buttonLabel: 'Enquire Now',
     interest: 'buying',
@@ -46,7 +46,7 @@ export const projectPages = {
     title: 'Upcoming Projects',
     banner: { heading: 'Upcoming Real Estate Projects', subheading: 'New Locations. New Opportunities. A Growing Future.' },
     intro: [
-      'At Ashapura Enterprises, we continuously explore new real estate opportunities to expand our project portfolio and serve a wider range of customers.',
+      'At Maa Ashapura Group, we continuously explore new real estate opportunities to expand our project portfolio and serve a wider range of customers.',
       'Our upcoming projects are planned across prominent and developing locations in Maharashtra, including Dombivli, Vangani, Vashi, and Panvel.',
       'Stay connected with us for updates, project announcements, and upcoming property opportunities.',
     ],
@@ -59,7 +59,7 @@ export const projectPages = {
     title: 'Completed Projects',
     banner: { heading: 'Our Completed Projects', subheading: 'Delivering Project Commitments Through Professional Coordination.' },
     intro: [
-      'Alongside our real estate activities, Ashapura Enterprises has been involved in tender-based civil contract projects.',
+      'Alongside our real estate activities, Maa Ashapura Group has been involved in tender-based civil contract projects.',
       'Our completed project portfolio reflects our participation in construction-related activities and our commitment to professional project coordination.',
     ],
   },
@@ -68,7 +68,7 @@ export const projectPages = {
 export const projectsPreview = {
   label: 'Our Portfolio',
   heading: 'Explore Our Real Estate Projects',
-  description: 'Discover our ongoing and upcoming real estate opportunities across key locations in Maharashtra. From residential developments to future investment opportunities, Ashapura Enterprises brings properties closer to your expectations.',
+  description: 'Discover our ongoing and upcoming real estate opportunities across key locations in Maharashtra. From residential developments to future investment opportunities, Maa Ashapura Group brings properties closer to your expectations.',
   categories: [
     { id: 'running', title: 'Running Projects', count: sum(runningProjects), to: '/projects/running' },
     { id: 'upcoming', title: 'Upcoming Projects', count: sum(upcomingProjects), to: '/projects/upcoming' },

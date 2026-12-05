@@ -3,6 +3,7 @@ import { FaChevronDown } from 'react-icons/fa'
 import QuickSearch from '../QuickSearch/QuickSearch'
 import Skyline from '../../common/Skyline/Skyline'
 import Button from '../../common/Button/Button'
+import SmartLink from '../../common/SmartLink'
 import useCountUp from '../../../hooks/useCountUp'
 import { home } from '../../../data/pageContent'
 import './HeroSection.css'
@@ -39,6 +40,7 @@ export default function HeroSection() {
       <div className="hero__cloud hero__cloud--2" aria-hidden="true" />
       <Skyline variant="hero" />
       <div className="container hero__content">
+        <SmartLink to="/services#self-redevelopment" className="hero__highlight anim">{hero.highlight}</SmartLink>
         <span className="hero__badge anim" style={{ '--d': '0.1s' }}>{hero.badge}</span>
         <h1 aria-label={hero.heading}>
           {hero.heading.split(' ').map((w, i) => (

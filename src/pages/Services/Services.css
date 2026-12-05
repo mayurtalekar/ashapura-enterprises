@@ -29,3 +29,6 @@
   .timeline__step { text-align: left; padding: 1.25rem 1.25rem 1.25rem 5rem; }
   .timeline__num { position: absolute; left: 0; top: 1rem; margin: 0; }
 }
+
+/* keep #anchor targets clear of the fixed navbar */
+.svc-row { scroll-margin-top: var(--navbar-height); }

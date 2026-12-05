@@ -150,7 +150,7 @@ export default function Contact() {
 
       <section className="contact-map" aria-label="Our location">
         {/* TODO: replace siteConfig.mapEmbedUrl with the exact Google Maps embed URL */}
-        <iframe title="Ashapura Enterprises location – Dombivli East" src={siteConfig.mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
+        <iframe title="Maa Ashapura Group location – Dombivli East" src={siteConfig.mapEmbedUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />
       </section>
 
       <section className="section section--dark biz-band">

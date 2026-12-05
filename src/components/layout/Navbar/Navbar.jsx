@@ -54,18 +54,14 @@ export default function Navbar() {
   }, [])
 
   // Hover opens the dropdown only on devices with a real pointer (desktop).
-  const canHover = () => window.matchMedia('(hover: hover) and (min-width: 992px)').matches
+  const canHover = () => window.matchMedia('(hover: hover) and (min-width: 1200px)').matches
   const projectsActive = pathname.startsWith('/projects')
 
   return (
     <header className={`navbar ${scrolled || menuOpen ? 'navbar--solid' : ''}`}>
       <div className="container navbar__inner">
-        <Link to="/" className="navbar__brand" aria-label="Ashapura Enterprises – Home">
-          <img src={logo} alt="Ashapura Enterprises logo" />
-          <span className="navbar__brand-text">
-            <strong>{siteConfig.shortName}</strong>
-            <small>ENTERPRISES</small>
-          </span>
+        <Link to="/" className="navbar__brand" aria-label="Maa Ashapura Group – Home">
+          <img src={logo} alt="Maa Ashapura Group logo" />
         </Link>
 
         <button

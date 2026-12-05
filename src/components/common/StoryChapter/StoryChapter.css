@@ -1,0 +1,6 @@
+.story-chapter { max-width: 820px; margin: 0 auto; padding: 0 0 3rem 1.75rem; border-left: 3px solid var(--color-primary); }
+.story-chapter:last-child { padding-bottom: 0; }
+.story-chapter__period { color: var(--color-primary); font-family: var(--font-heading); font-weight: 700; }
+.story-chapter h2 { margin: 0.25rem 0 1.25rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+.story-chapter p, .story-chapter ul { margin-bottom: 1.1rem; }
+.story-chapter ul { list-style: disc; padding-left: 1.25rem; }

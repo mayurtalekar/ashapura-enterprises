@@ -116,3 +116,8 @@ button { cursor: pointer; border: none; background: none; }
 .info-card, .why-item, .value-card, .process__step, .mv-card { will-change: transform; }
 .process__num { transition: color var(--transition), transform 0.4s ease; }
 .process__step:hover .process__num { transform: scale(1.15) translateX(-4px); }
+
+/* centred column of body copy */
+.prose { max-width: 820px; margin: 0 auto 3rem; }
+.prose:last-child { margin-bottom: 0; }
+.prose p { margin-bottom: 1.1rem; }

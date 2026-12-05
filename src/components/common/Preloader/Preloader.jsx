@@ -25,7 +25,7 @@ export default function Preloader() {
   if (phase === 'done') return null
   const heights = [70, 120, 95, 150, 85, 125, 60]
   return (
-    <div className={`preloader ${phase === 'leave' ? 'is-leaving' : ''}`} role="status" aria-label="Loading Ashapura Enterprises">
+    <div className={`preloader ${phase === 'leave' ? 'is-leaving' : ''}`} role="status" aria-label="Loading Maa Ashapura Group">
       <div className="preloader__inner">
         <svg viewBox="0 0 260 170" aria-hidden="true">
           {heights.map((h, i) => (
@@ -33,8 +33,8 @@ export default function Preloader() {
           ))}
           <line x1="0" y1="162" x2="260" y2="162" />
         </svg>
-        <div className="preloader__title">Ashapura <span>Enterprises</span></div>
-        <p>Building Trust. Creating Opportunities.</p>
+        <div className="preloader__title">Maa Ashapura <span>Group</span></div>
+        <p>More Than Business, A Bond for Life</p>
         <div className="preloader__bar"><i /></div>
       </div>
     </div>

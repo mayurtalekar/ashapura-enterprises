@@ -2,11 +2,9 @@
 .footer__grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.4fr; gap: 2.5rem; padding-bottom: 3rem; }
 .footer h3 { color: var(--footer-heading); font-size: 1.1rem; margin-bottom: 1.25rem; position: relative; padding-bottom: 0.75rem; }
 .footer h3::after { content: ''; position: absolute; left: 0; bottom: 0; width: 36px; height: 3px; background: var(--color-primary); border-radius: 3px; }
-.footer__brand { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1.25rem; color: var(--footer-heading); }
-.footer__brand img { height: 46px; width: 46px; border-radius: 10px; object-fit: cover; }
-.footer__brand span { display: flex; flex-direction: column; line-height: 1.1; }
-.footer__brand strong { font-family: var(--font-heading); font-size: 1.4rem; }
-.footer__brand small { font-size: 0.65rem; letter-spacing: 0.32em; color: var(--color-primary); font-weight: 600; }
+.footer__brand { display: inline-block; margin-bottom: 1rem; }
+.footer__brand img { width: 230px; padding: 6px 8px; background: #fff; border-radius: 10px; }
+.footer__slogan { color: var(--color-primary); font-weight: 600; margin-bottom: 0.75rem; }
 .footer__col ul { display: flex; flex-direction: column; gap: 0.7rem; }
 .footer a { transition: color var(--transition); }
 .footer a:hover { color: var(--color-primary); }
