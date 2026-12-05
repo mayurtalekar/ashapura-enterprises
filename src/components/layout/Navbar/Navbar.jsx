@@ -102,7 +102,9 @@ export default function Navbar() {
                   <ul className="navbar__submenu">
                     {item.children.map((child) => (
                       <li key={child.path}>
-                        <NavLink to={child.path} className="navbar__sublink">{child.label}</NavLink>
+                        {isEnabled(child.path)
+                          ? <NavLink to={child.path} className="navbar__sublink">{child.label}</NavLink>
+                          : <span className="navbar__sublink is-disabled" aria-disabled="true">{child.label}</span>}
                       </li>
                     ))}
                   </ul>

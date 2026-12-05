@@ -23,6 +23,7 @@ export default function ProjectsPreview() {
           {categories.map((c, i) => (
             <Reveal key={c.id} delay={i * 100}>
               <Tilt><SmartLink to={c.to} className="proj-cat">
+                {c.image && <img src={c.image} alt="" className="proj-cat__image" loading="lazy" />}
                 <Count value={c.count} />
                 <h3>{c.title}</h3>
                 <span className="proj-cat__link">View Projects <FaArrowRight aria-hidden="true" /></span>

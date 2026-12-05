@@ -7,6 +7,7 @@ import Services from './pages/Services/Services'
 import CompletedProjects from './pages/Projects/CompletedProjects'
 import RunningProjects from './pages/Projects/RunningProjects'
 import UpcomingProjects from './pages/Projects/UpcomingProjects'
+import ProjectDetail from './pages/Projects/ProjectDetail'
 import Contact from './pages/Contact/Contact'
 import Companies from './pages/Companies/Companies'
 import Team from './pages/Team/Team'
@@ -26,6 +27,7 @@ export default function App() {
         <Route path="/projects" element={<Navigate to="/projects/running" replace />} />
         <Route path="/projects/completed" element={<CompletedProjects />} />
         <Route path="/projects/running" element={<RunningProjects />} />
+        <Route path="/projects/running/:id" element={<ProjectDetail />} />
         <Route path="/projects/upcoming" element={<UpcomingProjects />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />

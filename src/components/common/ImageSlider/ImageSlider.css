@@ -1,0 +1,10 @@
+/* fills its positioned parent */
+.slider { position: absolute; inset: 0; }
+.slider__image { position: absolute; inset: 0 0 48px; }
+.slider__image img { width: 100%; height: 100%; object-fit: contain; }
+.slider__arrow { position: absolute; top: calc(50% - 24px); transform: translateY(-50%); z-index: 1; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(0, 0, 0, 0.6); color: var(--color-white); font-size: 1rem; transition: background var(--transition); }
+.slider__arrow:hover { background: var(--color-primary); }
+.slider__arrow--prev { left: 0.75rem; }
+.slider__arrow--next { right: 0.75rem; }
+.slider__caption { position: absolute; left: 0; right: 0; bottom: 0; height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 1.25rem; background: var(--surface); border-top: 1px solid var(--border); color: var(--heading); font-size: 0.9rem; font-weight: 600; }
+.featured__body .slider__caption, .featured__visual .slider__caption { margin: 0; }

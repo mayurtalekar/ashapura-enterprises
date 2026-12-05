@@ -4,7 +4,7 @@ import CTASection from '../../components/common/CTASection/CTASection'
 import Tilt from '../../components/common/Tilt'
 import Reveal from '../../components/common/Reveal'
 import usePageTitle from '../../hooks/usePageTitle'
-import { projectPages, sum } from '../../data/projects'
+import { projectPages, sum, countByLocation, imageDisclaimer } from '../../data/projects'
 import './Projects.css'
 
 // Shared layout for the Running and Upcoming project pages.
@@ -27,24 +27,29 @@ export default function ProjectListPage({ type }) {
             {page.items.map((item, i) => (
               <Reveal key={item.id} delay={(i % 3) * 100}>
                 <Tilt><ProjectCard
+                  name={item.name}
                   location={item.location}
                   count={item.count}
                   text={item.text}
                   image={item.image}
+                  gallery={item.gallery}
                   status={type}
                   statusLabel={page.statusLabel}
                   buttonLabel={page.buttonLabel}
+                  detailTo={item.details ? `/projects/${type}/${item.id}` : undefined}
                   to={`/contact?interest=${page.interest}&location=${encodeURIComponent(item.interestLocation)}`}
                 /></Tilt>
               </Reveal>
             ))}
           </div>
 
+          {page.items.some((item) => item.image) && <p className="proj-disclaimer">{imageDisclaimer}</p>}
+
           <Reveal className="summary-box">
             <h3>Portfolio Summary</h3>
             <ul>
-              {page.items.map((item) => (
-                <li key={item.id}><span>{item.location}</span><strong>{item.count} {item.count === 1 ? 'Project' : 'Projects'}</strong></li>
+              {countByLocation(page.items).map(([location, count]) => (
+                <li key={location}><span>{location}</span><strong>{count} {count === 1 ? 'Project' : 'Projects'}</strong></li>
               ))}
               <li className="summary-box__total"><span>Total</span><strong>{total}</strong></li>
             </ul>

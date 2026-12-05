@@ -20,7 +20,7 @@ src/
 ├── assets/images/logo.png
 ├── components/
 │   ├── layout/   Navbar, Footer, Layout (Navbar + Outlet + Footer + WhatsApp button)
-│   ├── common/   Shared UI: Button, SmartLink, Reveal, PageBanner, SectionHeading, cards, StoryChapter, ...
+│   ├── common/   Shared UI: Button, SmartLink, Reveal, PageBanner, SectionHeading, cards, ImageSlider, StoryChapter, ...
 │   └── home/     Home page sections
 ├── pages/        Home, About, Services, Companies, Team, Projects (completed/running/upcoming), Contact, NotFound
 ├── data/         Page content (siteConfig, pageContent, story, group, companies, team, services, projects, ...)
@@ -44,10 +44,10 @@ src/
 | Phone, email, address, WhatsApp, map, social links, nav links | `src/data/siteConfig.js` |
 | Logo | replace `src/assets/images/logo.png` (and `public/favicon.png`) |
 | Colors, fonts, spacing | `src/styles/variables.css` |
-| Project photos | set the `image` field of an item in `src/data/projects.js` (import the image file) |
+| Project photos and details | `src/data/projects.js`; images in `src/assets/images/projects/` |
 | Contact form submission | `// TODO` in `src/pages/Contact/Contact.jsx` (API / EmailJS) |
 
 ## Routes
 
-`/`, `/about`, `/services`, `/companies`, `/team`, `/projects/completed`, `/projects/running`, `/projects/upcoming`, `/contact`, and a 404 fallback.
+`/`, `/about`, `/services`, `/companies`, `/team`, `/projects/completed`, `/projects/running`, `/projects/running/:id`, `/projects/upcoming`, `/contact`, and a 404 fallback.
 The contact page accepts `?interest=` (buying, selling, builder, reseller, civil, general) and `?location=` to prefill the form.

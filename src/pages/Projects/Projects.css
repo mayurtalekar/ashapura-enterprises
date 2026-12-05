@@ -21,5 +21,15 @@
 .featured__table th, .featured__table td { text-align: left; padding: 0.7rem 0; border-bottom: 1px solid var(--border); vertical-align: top; }
 .featured__table th { width: 38%; color: var(--heading); font-family: var(--font-heading); font-weight: 600; font-size: 0.92rem; padding-right: 1rem; }
 
-@media (max-width: 992px) { .featured { grid-template-columns: 1fr; } .featured__visual { min-height: 240px; } }
+@media (max-width: 992px) { .featured { grid-template-columns: 1fr; } .featured__visual { min-height: 240px; } .featured__visual--slider { min-height: 340px; } }
 @media (max-width: 768px) { .proj-grid--four { grid-template-columns: 1fr; } .featured__body { padding: 1.5rem; } }
+
+.featured__visual .badge { z-index: 1; font-size: 0.75rem; }
+.featured__visual--slider img { object-fit: contain; }
+.featured__visual--slider svg { filter: none; }
+.featured__action { margin-top: 1.5rem; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 1.5rem; }
+.gallery__item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.gallery__item img { width: 100%; height: 280px; object-fit: contain; }
+.gallery__item figcaption { padding: 0.9rem 1.25rem; border-top: 1px solid var(--border); font-weight: 600; color: var(--heading); }
+.proj-disclaimer { margin-top: 1.5rem; text-align: center; font-size: 0.85rem; }
