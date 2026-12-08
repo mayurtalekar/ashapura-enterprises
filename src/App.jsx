@@ -27,7 +27,7 @@ export default function App() {
         <Route path="/projects" element={<Navigate to="/projects/running" replace />} />
         <Route path="/projects/completed" element={<CompletedProjects />} />
         <Route path="/projects/running" element={<RunningProjects />} />
-        <Route path="/projects/running/:id" element={<ProjectDetail />} />
+        <Route path="/projects/:status/:id" element={<ProjectDetail />} />
         <Route path="/projects/upcoming" element={<UpcomingProjects />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />

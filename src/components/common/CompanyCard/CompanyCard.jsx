@@ -1,12 +1,12 @@
 import './CompanyCard.css'
 
-export default function CompanyCard({ name, activity, registration, image }) {
+export default function CompanyCard({ name, type, location, people = [] }) {
+  const meta = [type, location].filter(Boolean).join(' · ')
   return (
     <article className="company-card">
-      {image && <img src={image} alt={name} />}
       <h3>{name}</h3>
-      <p>{activity}</p>
-      {registration && <p>{registration}</p>}
+      {meta && <p className="company-card__meta">{meta}</p>}
+      {people.length > 0 && <ul>{people.map((person) => <li key={person}>{person}</li>)}</ul>}
     </article>
   )
 }

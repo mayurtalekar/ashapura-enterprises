@@ -1,13 +1,13 @@
 // icon is a key resolved in components (see ServiceCard iconMap)
 export const servicesPreview = [
+  { id: 'self-redevelopment', icon: 'redevelop', title: 'Self Redevelopment Services', text: 'We support housing societies that wish to redevelop their own buildings, with guidance on planning, documentation and execution.' },
+  { id: 'civil-contracts-tender-projects', icon: 'hardhat', title: 'Civil Contracts & Tender Projects', text: 'Maa Ashapura Group also undertakes civil contract and tender-related project work, contributing to construction and infrastructure development.' },
   { id: 'residential-property-sales', icon: 'home', title: 'Residential Property Sales', text: 'Explore residential property opportunities across different locations. We help buyers discover suitable properties based on their requirements, preferences, and budgets.' },
   { id: 'property-marketing-selling', icon: 'bullhorn', title: 'Property Marketing & Selling', text: 'We provide customized marketing support for individual property owners, helping showcase properties through online and offline promotional channels to connect with potential buyers.' },
   { id: 'builder-developer-collaboration', icon: 'building', title: 'Builder & Developer Collaboration', text: 'We collaborate with builders and developers to promote residential projects, increase property visibility, and connect developments with prospective customers.' },
   { id: 'reseller-network', icon: 'network', title: 'Reseller Network', text: 'We work with property resellers to create opportunities, expand market reach, and facilitate property transactions through professional coordination.' },
   { id: 'administrative-documentation-support', icon: 'file', title: 'Administrative & Documentation Support', text: 'We assist with property-related documentation coordination, appointment scheduling, client communication, and transaction-related administrative activities.' },
-  { id: 'civil-contracts-tender-projects', icon: 'hardhat', title: 'Civil Contracts & Tender Projects', text: 'Maa Ashapura Group also undertakes civil contract and tender-related project work, contributing to construction and infrastructure development.' },
   { id: 'infrastructure-development', icon: 'road', title: 'Infrastructure Development', text: 'We pursue infrastructure development opportunities, bringing together professional expertise, planning and project coordination.' },
-  { id: 'self-redevelopment', icon: 'redevelop', title: 'Self Redevelopment Services', text: 'We support housing societies that wish to redevelop their own buildings, with guidance on planning, documentation and execution.' },
 ]
 
 export const servicesIntro = {
@@ -17,6 +17,8 @@ export const servicesIntro = {
 }
 
 export const detailedServices = [
+  { id: 'self-redevelopment', icon: 'redevelop', title: 'Self Redevelopment Services', paragraphs: ['We support co-operative housing societies that wish to redevelop their own buildings. Our team offers guidance and coordination across planning, documentation and project execution.'] },
+  { id: 'civil-contracts-tender-projects', icon: 'hardhat', title: 'Civil Contracts & Tender Projects', paragraphs: ['Maa Ashapura Group is also involved in civil contract and tender-related project activities. We aim to contribute to construction and development projects through professional coordination and responsible project execution.'] },
   { id: 'residential-property-sales', icon: 'home', title: 'Residential Property Sales', paragraphs: ['We help customers explore residential property opportunities across various locations. From identifying suitable developments to coordinating property visits, our focus is on making the property selection process convenient and informed.'] },
   { id: 'property-marketing-selling', icon: 'bullhorn', title: 'Property Marketing & Selling', paragraphs: ['Our individual selling plan combines digital marketing and traditional promotional methods to increase property visibility. We develop customized marketing approaches based on property features, target buyers, and market requirements.'] },
   { id: 'builder-developer-collaboration', icon: 'building', title: 'Builder & Developer Collaboration', paragraphs: ['We collaborate with builders and developers to promote their residential projects and connect them with potential customers. Our focus is on creating better project visibility and supporting property sales through effective marketing and coordination.'] },
@@ -27,9 +29,7 @@ export const detailedServices = [
     'Our team assists with customer inquiries, appointment scheduling, property-related coordination, and regular updates throughout the transaction process.',
     'By streamlining these activities, we help clients focus on evaluating their property options and making informed decisions.',
   ] },
-  { id: 'civil-contracts-tender-projects', icon: 'hardhat', title: 'Civil Contracts & Tender Projects', paragraphs: ['Maa Ashapura Group is also involved in civil contract and tender-related project activities. We aim to contribute to construction and development projects through professional coordination and responsible project execution.'] },
   { id: 'infrastructure-development', icon: 'road', title: 'Infrastructure Development', paragraphs: ['Infrastructure development is one of the business activities of Maa Ashapura Group. We bring together professional expertise, planning and project coordination to pursue infrastructure opportunities.'] },
-  { id: 'self-redevelopment', icon: 'redevelop', title: 'Self Redevelopment Services', paragraphs: ['We support co-operative housing societies that wish to redevelop their own buildings. Our team offers guidance and coordination across planning, documentation and project execution.'] },
 ]
 
 export const sellingPlan = {

@@ -24,7 +24,7 @@ const siteConfig = {
   ],
   // Pages that are clickable for now. Add '/about', '/services', '/projects/running', '/projects/completed',
   // '/projects/upcoming', '/contact' here when you are ready to open them up.
-  enabledPaths: ['/', '/about', '/services', '/companies', '/team', '/projects/running', '/projects/completed'],
+  enabledPaths: ['/', '/about', '/services', '/companies', '/team', '/projects/running', '/projects/completed', '/projects/upcoming'],
   navLinks: [
     { label: 'Home', path: '/' },
     { label: 'About', path: '/about' },

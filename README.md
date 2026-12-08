@@ -49,5 +49,5 @@ src/
 
 ## Routes
 
-`/`, `/about`, `/services`, `/companies`, `/team`, `/projects/completed`, `/projects/running`, `/projects/running/:id`, `/projects/upcoming`, `/contact`, and a 404 fallback.
+`/`, `/about`, `/services`, `/companies`, `/team`, `/projects/completed`, `/projects/running`, `/projects/running/:id`, `/projects/upcoming`, `/projects/upcoming/:id`, `/contact`, and a 404 fallback.
 The contact page accepts `?interest=` (buying, selling, builder, reseller, civil, general) and `?location=` to prefill the form.

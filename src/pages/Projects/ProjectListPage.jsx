@@ -1,10 +1,11 @@
+import SectionHeading from '../../components/common/SectionHeading/SectionHeading'
 import PageBanner from '../../components/common/PageBanner/PageBanner'
 import ProjectCard from '../../components/common/ProjectCard/ProjectCard'
 import CTASection from '../../components/common/CTASection/CTASection'
 import Tilt from '../../components/common/Tilt'
 import Reveal from '../../components/common/Reveal'
 import usePageTitle from '../../hooks/usePageTitle'
-import { projectPages, sum, countByLocation, imageDisclaimer } from '../../data/projects'
+import { projectPages, sum, countByLocation, imageDisclaimer, proposedWork } from '../../data/projects'
 import './Projects.css'
 
 // Shared layout for the Running and Upcoming project pages.
@@ -56,6 +57,23 @@ export default function ProjectListPage({ type }) {
           </Reveal>
         </div>
       </section>
+
+      {type === 'upcoming' && (
+        <section className="section section--light">
+          <div className="container">
+            <Reveal><SectionHeading label={proposedWork.label} heading={proposedWork.heading} /></Reveal>
+            <div className="grid grid-3">
+              {proposedWork.items.map((w, i) => (
+                <Reveal key={w.location} delay={i * 100} className="proposed-card">
+                  <strong>{w.area}</strong>
+                  <h3>{w.location}</h3>
+                  <p>{w.type}</p>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <CTASection />
     </>

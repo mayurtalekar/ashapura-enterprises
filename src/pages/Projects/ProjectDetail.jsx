@@ -6,18 +6,18 @@ import Button from '../../components/common/Button/Button'
 import Reveal from '../../components/common/Reveal'
 import ImageSlider from '../../components/common/ImageSlider/ImageSlider'
 import usePageTitle from '../../hooks/usePageTitle'
-import { projectPages, runningProjects, imageDisclaimer } from '../../data/projects'
+import { projectPages, imageDisclaimer } from '../../data/projects'
 import './Projects.css'
 
-function Detail({ project }) {
+function Detail({ project, status }) {
   usePageTitle(project.name)
-  const page = projectPages.running
+  const page = projectPages[status]
   return (
     <>
       <PageBanner
         heading={project.name}
         subheading={project.text}
-        breadcrumbs={[{ label: page.title, to: '/projects/running' }, { label: project.name }]}
+        breadcrumbs={[{ label: page.title, to: `/projects/${status}` }, { label: project.name }]}
       />
 
       <section className="section">
@@ -25,7 +25,7 @@ function Detail({ project }) {
           <Reveal className="featured">
             <div className="featured__visual featured__visual--slider pattern-dark">
               <ImageSlider photos={project.gallery} title={project.name} />
-              <span className="badge badge--running">{page.statusLabel}</span>
+              <span className={`badge badge--${status}`}>{page.statusLabel}</span>
             </div>
             <div className="featured__body">
               <h2>Project Details</h2>
@@ -66,7 +66,7 @@ function Detail({ project }) {
 }
 
 export default function ProjectDetail() {
-  const { id } = useParams()
-  const project = runningProjects.find((p) => p.id === id && p.details)
-  return project ? <Detail key={project.id} project={project} /> : <Navigate to="/projects/running" replace />
+  const { status, id } = useParams()
+  const project = projectPages[status]?.items?.find((p) => p.id === id && p.details)
+  return project ? <Detail key={project.id} project={project} status={status} /> : <Navigate to="/projects/running" replace />
 }

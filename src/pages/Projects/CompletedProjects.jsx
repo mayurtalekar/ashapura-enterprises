@@ -1,9 +1,9 @@
-import { FaHardHat } from 'react-icons/fa'
 import PageBanner from '../../components/common/PageBanner/PageBanner'
 import CTASection from '../../components/common/CTASection/CTASection'
 import Reveal from '../../components/common/Reveal'
+import ImageSlider from '../../components/common/ImageSlider/ImageSlider'
 import usePageTitle from '../../hooks/usePageTitle'
-import { completedProjects, projectPages } from '../../data/projects'
+import { completedProjects, projectPages, imageDisclaimer } from '../../data/projects'
 import './Projects.css'
 
 export default function CompletedProjects() {
@@ -21,8 +21,8 @@ export default function CompletedProjects() {
 
           {completedProjects.map((project) => (
             <Reveal as="article" key={project.id} className="featured">
-              <div className="featured__visual pattern-dark">
-                {project.image ? <img src={project.image} alt={project.name} /> : <FaHardHat aria-hidden="true" />}
+              <div className="featured__visual featured__visual--slider pattern-dark">
+                <ImageSlider photos={project.gallery} title={project.name} />
                 <span className="badge badge--completed">Completed</span>
               </div>
               <div className="featured__body">
@@ -38,6 +38,7 @@ export default function CompletedProjects() {
               </div>
             </Reveal>
           ))}
+          <p className="proj-disclaimer">{imageDisclaimer}</p>
         </div>
       </section>
 

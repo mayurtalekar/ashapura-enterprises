@@ -1,10 +1,10 @@
 import siteConfig from './siteConfig'
+import { totalProjects } from './projects'
 
 // Page-level copy for Home, About and Contact.
 export const home = {
   hero: {
-    highlight: 'Self Redevelopment Services',
-    badge: 'Real Estate | Property Development | Civil Contracts | Infrastructure',
+    badge: 'Self Redevelopment Services | Real Estate | Property Development | Civil Contracts | Infrastructure',
     heading: 'Building Trust. Creating Opportunities. Shaping Tomorrow.',
     subheading: 'More Than Business, A Bond for Life',
     description: 'Maa Ashapura Group is a business group that began its journey in 2014, committed to connecting property buyers, sellers, builders, and resellers with valuable real estate opportunities. With a focus on trust, transparency, and customer satisfaction, we strive to make every property journey smooth, informed, and rewarding.',
@@ -12,7 +12,7 @@ export const home = {
     secondaryButton: { label: 'Contact Us', to: '/contact' },
     stats: [
       { value: '2014', label: 'Established' },
-      { value: '11', label: 'Projects' },
+      { value: String(totalProjects), label: 'Projects' },
       { value: '2', label: 'States (Maharashtra & Gujarat)' },
       { value: 'RERA', label: siteConfig.registrations },
     ],
@@ -106,7 +106,7 @@ export const faqs = {
 }
 
 export const marquee = [
-  'Dombivli', 'Neral', 'Panvel', 'Vangani', 'Vashi', 'Residential Sales', 'Property Marketing',
-  'Self Redevelopment', 'Infrastructure Development',
-  'Builder Collaboration', 'Reseller Network', 'Civil Contracts', 'Since 2014', 'MCA | ROF | RERA | MSME',
+  'Dombivli', 'Neral', 'Panvel', 'Vangani', 'Vashi', 'Self Redevelopment', 'Civil Contracts',
+  'Residential Sales', 'Property Marketing', 'Builder Collaboration', 'Reseller Network',
+  'Infrastructure Development', 'Since 2014', 'MCA | ROF | RERA | MSME',
 ]
