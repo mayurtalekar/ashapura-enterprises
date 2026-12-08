@@ -14,7 +14,7 @@ const person = (name, post) => ({ name, post, image: photos[name] ?? null })
 
 // founders have their own group, under these names in the company lists
 const FOUNDERS_IN_COMPANIES = ['Viral J Pethani', 'Nitin J Mehta']
-const FULL_NAMES = { 'D R Jadhav': 'Dinesh Ramesh Jadhav' }
+const FULL_NAMES = { 'D R Jadhav': 'Dinesh Ramesh Jadhav', 'Rushabh Shah': 'Rushabh Mahesh Shah' }
 const POSTS = { 'Limited Company': 'Director', 'Partnership Firm': 'Partner', Proprietorship: 'Proprietor' }
 
 // everyone named under a sister concern, with the posts they hold across companies

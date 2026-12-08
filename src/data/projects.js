@@ -251,7 +251,7 @@ export const projectsPreview = {
   description: 'Discover our ongoing and upcoming real estate opportunities across key locations in Maharashtra. From residential developments to future investment opportunities, Maa Ashapura Group brings properties closer to your expectations.',
   categories: [
     { id: 'running', image: sudeepView, title: 'Running Projects', count: sum(runningProjects), to: '/projects/running' },
-    { id: 'upcoming', title: 'Upcoming Projects', count: sum(upcomingProjects), to: '/projects/upcoming' },
+    { id: 'upcoming', image: ragaiView, title: 'Upcoming Projects', count: sum(upcomingProjects), to: '/projects/upcoming' },
     { id: 'completed', image: saiShakti, title: 'Completed Projects', count: completedProjects.length, to: '/projects/completed' },
   ],
   buttonLabel: 'View All Projects',

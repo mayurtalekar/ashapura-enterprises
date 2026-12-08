@@ -27,7 +27,7 @@ export const companies = [
   { name: 'Shree Mahakaleshwar Construction LLP', type: FIRM, location: 'Dombivli', people: ['Dr. Ritikesh Karsan Patil', 'Viral J Pethani'] },
   { name: 'Saindane Construction Pvt. Ltd.', type: LIMITED, location: 'Dombivli', people: ['Viral J Pethani', 'Vinay Saindane'] },
   { name: 'Shree Navnath Construction LLP', type: FIRM, people: ['Dinesh Ramesh Jadhav', 'Viral J Pethani', 'Pravin Uttamrao Kothwal', 'Amol Chavan', 'Nilesh Panchabhai'] },
-  { name: 'RS07 Enterprises', type: PROPRIETOR, people: ['Rushabh Shah'] },
+  { name: 'RS07 Enterprises', type: PROPRIETOR, people: ['Rushabh Mahesh Shah'] },
   { name: 'Shree Construction', type: FIRM, people: ['Sameer Chavan', 'Viral J Pethani'] },
 ]
 
