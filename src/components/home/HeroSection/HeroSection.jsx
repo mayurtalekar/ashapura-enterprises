@@ -1,6 +1,5 @@
 import { useRef } from 'react'
 import { FaChevronDown } from 'react-icons/fa'
-import QuickSearch from '../QuickSearch/QuickSearch'
 import Skyline from '../../common/Skyline/Skyline'
 import Button from '../../common/Button/Button'
 import useCountUp from '../../../hooks/useCountUp'
@@ -50,7 +49,6 @@ export default function HeroSection() {
           <Button to={hero.primaryButton.to}>{hero.primaryButton.label}</Button>
           <Button variant="outline" to={hero.secondaryButton.to}>{hero.secondaryButton.label}</Button>
         </div>
-        <QuickSearch />
       </div>
       <span className="hero__scroll" aria-hidden="true"><FaChevronDown /></span>
       <div className="hero__stats anim" style={{ '--d': '1s' }}>

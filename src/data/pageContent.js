@@ -1,5 +1,6 @@
 import siteConfig from './siteConfig'
 import { totalProjects } from './projects'
+import introImage from '../assets/images/projects/ayaan-enclave-1.jpg'
 
 // Page-level copy for Home, About and Contact.
 export const home = {
@@ -25,6 +26,8 @@ export const home = {
       'Our approach is built on transparency, professional guidance, and long-term relationships. Whether you are looking to purchase a new property, sell an existing one, explore upcoming developments, or collaborate on real estate opportunities, Maa Ashapura Group is committed to supporting you at every step.',
     ],
     button: { label: 'Know More About Us', to: '/about' },
+    image: introImage,
+    imageAlt: 'Ayaan Enclave, a project by Friends Developers in Dombivli East',
     card: { big: '2014', small: 'Since' },
   },
   cta: {

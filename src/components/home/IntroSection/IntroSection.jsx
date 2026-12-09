@@ -1,4 +1,3 @@
-import { FaBuilding } from 'react-icons/fa'
 import Button from '../../common/Button/Button'
 import Reveal from '../../common/Reveal'
 import SectionHeading from '../../common/SectionHeading/SectionHeading'
@@ -15,8 +14,8 @@ export default function IntroSection() {
           {intro.paragraphs.map((p) => <p key={p} className="intro__p">{p}</p>)}
           <Button to={intro.button.to}>{intro.button.label}</Button>
         </Reveal>
-        <Reveal variant="right" delay={150} className="intro__visual pattern-dark">
-          <FaBuilding className="intro__icon" aria-hidden="true" />
+        <Reveal variant="right" delay={150} className="intro__visual">
+          <img src={intro.image} alt={intro.imageAlt} loading="lazy" />
           <div className="intro__card">
             <span>{intro.card.small}</span>
             <strong>{intro.card.big}</strong>
