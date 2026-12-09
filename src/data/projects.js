@@ -120,7 +120,7 @@ export const runningProjects = [
     id: 'neral-row-houses', location: 'Neral', interestLocation: 'Neral', count: 1,
     name: 'Malegaon Row Houses',
     image: neralRowHouses,
-    text: 'Ongoing row house project in Neral.',
+    text: 'Civil contract by Ashapura Property Hub and project by CK Buildcon.',
     details: [
       ['Location', 'Malegaon, Neral.'],
       ['Project By', 'CK Buildcon'],
