@@ -45,6 +45,18 @@ function Detail({ project, status }) {
         </div>
       </section>
 
+      {project.video && (
+        <section className="section">
+          <div className="container">
+            <Reveal><SectionHeading label="Video" heading="Site Progress" /></Reveal>
+            <Reveal as="figure" className="project-video">
+              <video src={project.video.src} poster={project.video.poster} controls playsInline preload="none" aria-label={`${project.name} – ${project.video.caption}`} />
+              <figcaption>{project.video.caption}</figcaption>
+            </Reveal>
+          </div>
+        </section>
+      )}
+
       <section className="section section--light">
         <div className="container">
           <Reveal><SectionHeading label="Gallery" heading="Views & Plans" subheading="Select an image to open it in full size." /></Reveal>

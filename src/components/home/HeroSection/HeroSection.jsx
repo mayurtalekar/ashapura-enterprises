@@ -6,12 +6,12 @@ import useCountUp from '../../../hooks/useCountUp'
 import { home } from '../../../data/pageContent'
 import './HeroSection.css'
 
-function Stat({ value, label }) {
+function Stat({ value, label, grouped }) {
   const [ref, shown] = useCountUp(value)
-  // years like 2014 should not be comma-formatted
+  // only `grouped` stats get commas, so years like 2014 stay as they are
   return (
     <div className="hero__stat">
-      <strong ref={ref}>{shown}</strong>
+      <strong ref={ref}>{grouped ? shown.toLocaleString('en-IN') : shown}</strong>
       <span>{label}</span>
     </div>
   )

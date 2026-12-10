@@ -1,4 +1,4 @@
-// TODO: replace all placeholder contact details below with real ones.
+// TODO: replace the remaining placeholder contact details below with real ones.
 const siteConfig = {
   name: 'Maa Ashapura Group',
   slogan: 'More Than Business, A Bond for Life',
@@ -7,8 +7,8 @@ const siteConfig = {
   established: 2014,
   description:
     'Established in 2014, Maa Ashapura Group is a real estate group registered under MCA, ROF, RERA and MSME, providing reliable property solutions across Maharashtra and Gujarat.',
-  phone: '+91 XXXXX XXXXX', // TODO: replace
-  whatsapp: '91XXXXXXXXXX', // TODO: replace (country code + number, digits only)
+  phone: '+91 98673 03037',
+  whatsapp: '919867303037', // country code + number, digits only
   email: 'info@ashapuraenterprises.com', // TODO: replace
   address: 'Dombivli, Maharashtra, India', // TODO: replace
   workingHours: 'Mon – Sat: 10:00 AM – 7:00 PM',

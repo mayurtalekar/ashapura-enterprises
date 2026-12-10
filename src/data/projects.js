@@ -3,6 +3,8 @@ import ayaan2 from '../assets/images/projects/ayaan-enclave-2.jpg'
 import nikiNight from '../assets/images/projects/niki-tower-night.jpg'
 import nikiLake from '../assets/images/projects/niki-tower-lake-view.jpg'
 import nikiConnect from '../assets/images/projects/niki-tower-connectivity.jpg'
+import nikiVideo from '../assets/videos/niki-tower-progress.mp4'
+import nikiVideoPoster from '../assets/images/projects/niki-tower-progress-poster.jpg'
 import ragaiView from '../assets/images/projects/ragai-palace-view.jpg'
 import ragaiFloor from '../assets/images/projects/ragai-palace-floor-plan.jpg'
 import ragaiGround from '../assets/images/projects/ragai-palace-ground-plan.jpg'
@@ -175,6 +177,7 @@ export const runningProjects = [
       { src: nikiLake, caption: 'Lake view and highway touch' },
       { src: nikiConnect, caption: 'Connectivity' },
     ],
+    video: { src: nikiVideo, poster: nikiVideoPoster, caption: 'Current site progress (December 2026)' },
   },
 ]
 

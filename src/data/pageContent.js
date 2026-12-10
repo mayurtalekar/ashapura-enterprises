@@ -16,6 +16,8 @@ export const home = {
       { value: String(totalProjects), label: 'Projects' },
       { value: '2', label: 'States (Maharashtra & Gujarat)' },
       { value: 'RERA', label: siteConfig.registrations },
+      { value: '41000', label: 'Total Sq. Ft. Delivered as a Developer', grouped: true },
+      { value: '96000', label: 'Total Sq. Ft. Delivered as a Contractor', grouped: true },
     ],
   },
   intro: {
