@@ -100,17 +100,18 @@ export const runningProjects = [
     ],
   },
   {
-    id: 'ayre-road', location: 'Dombivli', interestLocation: 'Dombivli', count: 1,
-    name: 'New Ayre Road Project',
+    id: 'omkar-urban-greens', location: 'Dombivli', interestLocation: 'Dombivli', count: 1,
+    name: 'Omkar Urban Greens',
     image: ayreDay,
     text: 'Ongoing project at Rajaji Path, New Ayre Road, near Swaminarayan Temple, Dombivli East.',
     details: [
+      ['Project Name', 'Omkar Urban Greens'],
       ['Location', 'Rajaji Path, New Ayre Road, near Swaminarayan Temple, Dombivli East.'],
       ['Project By', 'Shree Vighnaharta Construction'],
       ['Civil Contract By', 'Shree Mahakaleshwar Construction LLP'],
       ['Status', 'Running'],
     ],
-    description: ['An ongoing project in Dombivli East, located on Rajaji Path, New Ayre Road, near Swaminarayan Temple.'],
+    description: ['Omkar Urban Greens is an ongoing project in Dombivli East, located on Rajaji Path, New Ayre Road, near Swaminarayan Temple.'],
     gallery: [
       { src: ayreDay, caption: 'Day view' },
       { src: ayreEvening, caption: 'Evening view' },

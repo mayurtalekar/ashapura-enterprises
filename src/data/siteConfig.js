@@ -9,7 +9,10 @@ const siteConfig = {
     'Established in 2014, Maa Ashapura Group is a real estate group registered under MCA, ROF, RERA and MSME, providing reliable property solutions across Maharashtra and Gujarat.',
   phone: '+91 98673 03037',
   whatsapp: '919867303037', // country code + number, digits only
-  email: 'info@ashapuraenterprises.com', // TODO: replace
+  email: 'ashapuraenterprises8een@gmail.com',
+  // Inbox that receives every Contact form submission, through FormSubmit (free).
+  // Put the email (later FormSubmit's random alias for it) here. Empty = the form reports an error.
+  formEmail: 'ashapuraenterprises8een@gmail.com',
   address: 'Dombivli, Maharashtra, India', // TODO: replace
   workingHours: 'Mon – Sat: 10:00 AM – 7:00 PM',
   // TODO: replace with the real Google Maps embed URL

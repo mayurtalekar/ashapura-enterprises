@@ -43,6 +43,7 @@ export default function Contact() {
   const [errors, setErrors] = useState({})
   const [loading, setLoading] = useState(false)
   const [success, setSuccess] = useState(false)
+  const [failed, setFailed] = useState(false)
 
   const handleChange = (e) => {
     const { name, value } = e.target
@@ -53,17 +54,41 @@ export default function Contact() {
   const handleSubmit = async (e) => {
     e.preventDefault()
     setSuccess(false)
+    setFailed(false)
     const found = validate(values)
     setErrors(found)
     if (Object.keys(found).length) return
 
     setLoading(true)
-    // TODO: send `values` to an API / EmailJS here, e.g.
-    // await emailjs.send(SERVICE_ID, TEMPLATE_ID, values, PUBLIC_KEY)
-    await new Promise((r) => setTimeout(r, 1000))
-    setLoading(false)
-    setSuccess(true)
-    setValues({ ...initial, interest: '', location: '' })
+    try {
+      if (!siteConfig.formEmail) throw new Error('No form email set in siteConfig.formEmail')
+      const res = await fetch(`https://formsubmit.co/ajax/${siteConfig.formEmail}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          _subject: `New website inquiry from ${values.name.trim()}`,
+          _template: 'table',
+          _captcha: 'false',
+          _replyto: values.email.trim(),
+          'Full Name': values.name.trim(),
+          'Email': values.email.trim(),
+          'Mobile': values.mobile.trim(),
+          'Interested In': contact.interests.find((i) => i.value === values.interest)?.label ?? values.interest,
+          'Preferred Location': values.location || '-',
+          'Message': values.message.trim() || '-',
+          'Sent From': window.location.href,
+        }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok || data.success === 'false' || data.success === false) throw new Error(data.message || `Status ${res.status}`)
+      setSuccess(true)
+      setValues({ ...initial, interest: '', location: '' })
+    } catch (err) {
+      console.error('Contact form failed:', err)
+      setFailed(true)
+    } finally {
+      setLoading(false)
+    }
   }
 
   const tel = `tel:${siteConfig.phone.replace(/\s/g, '')}`
@@ -113,6 +138,11 @@ export default function Contact() {
                   <FaCheckCircle aria-hidden="true" />
                   <span>Thank you! Your inquiry has been submitted. Our team will get back to you shortly.</span>
                 </div>
+              )}
+              {failed && (
+                <p className="form-error" role="alert">
+                  Sorry, we could not send your inquiry. Please call us on <a href={tel}>{siteConfig.phone}</a> or try again.
+                </p>
               )}
               <form onSubmit={handleSubmit} noValidate>
                 {field('name', 'Full Name', { type: 'text', autoComplete: 'name' }, true)}
